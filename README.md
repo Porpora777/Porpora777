@@ -13,3 +13,5 @@ My contributions:
 
 ## Skills
 Python • Linux • Git/GitHub • Log Analysis • Incident Triage • Technical Documentation
+## Qualifications
+Cyber/IT and Data analytics professional with 6 years of active-duty United States Air Force. Top Secret clearance, CompTIA Security+, and a Bachelor of Science in Computer Science.
