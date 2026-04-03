@@ -1,16 +1,15 @@
-## Hi there 👋
+# Nicholas Porpora
 
-<!--
-**Porpora777/Porpora777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity / IT professional with a B.S. in Computer Science, CompTIA Security+, and experience supporting secure enterprise environments.
 
-Here are some ideas to get you started:
+## Featured Project
+### CyberRisk Monitor
+Team capstone repository: [CyberRisk](https://github.com/CMSC-495-capstone-spring2026-cyberrisk/CyberRisk)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My contributions:
+- Risk scoring support and system integration
+- Frontend and UI development and intergration.
+- Documentation and usability support
+
+## Skills
+Python • Linux • Git/GitHub • Log Analysis • Incident Triage • Technical Documentation
