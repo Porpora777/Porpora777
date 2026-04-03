@@ -8,10 +8,10 @@ Team capstone repository: [CyberRisk](https://github.com/CMSC-495-capstone-sprin
 
 My contributions:
 - Risk scoring support and system integration
-- Frontend and UI development and intergration.
+- Frontend/UI support and QA validation
 - Documentation and usability support
 
 ## Skills
 Python • Linux • Git/GitHub • Log Analysis • Incident Triage • Technical Documentation
 ## Qualifications
-Cyber/IT and Data analytics professional with 6 years of active-duty United States Air Force. Top Secret clearance, CompTIA Security+, and a Bachelor of Science in Computer Science.
+Cyber/IT and Data analytics professional with 6 years of active-duty United States Air Force / NSA. Top Secret clearance, CompTIA Security+, and a Bachelor of Science in Computer Science.
