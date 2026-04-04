@@ -8,7 +8,7 @@ Team capstone repository: [CyberRisk](https://github.com/CMSC-495-capstone-sprin
 
 My contributions:
 - Risk scoring support and system integration
-- Frontend/UI support and QA validation
+- Frontend/UI development, QA validation, and workflow testing
 - Documentation and usability support
 
 ## Skills
